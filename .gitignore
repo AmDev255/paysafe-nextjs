@@ -5,6 +5,5 @@ coverage/
 .env*
 !.env.example
 *.tgz
-!vendor/*.tgz
 examples/app-router/package-lock.json
 examples/app-router/next-env.d.ts

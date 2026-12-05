@@ -19,11 +19,9 @@ Part of the [PaySafe SDK directory](https://github.com/AmDev255/paysafe-sdks). A
 npm install paysafe-tz paysafe-tz-nextjs
 ```
 
-Until both packages are on npm, install from the repositories: `npm install github:AmDev255/paysafe-node github:AmDev255/paysafe-nextjs`. This repository keeps a built copy of `paysafe-tz` under `vendor/` so its own tests run without the registry.
-
 ## Requirements
 
-Next.js 14 or 15 (App Router) on Node.js 20 or newer. Depends on the `paysafe-tz` Node.js SDK as a peer dependency. Server-side only: the secret key never reaches the browser.
+Next.js 14, 15 or 16 (App Router) on Node.js 20 or newer. Depends on the `paysafe-tz` Node.js SDK as a peer dependency. Server-side only: the secret key never reaches the browser.
 
 ## Authentication
 

@@ -56,7 +56,7 @@
     "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build"
   },
   "peerDependencies": {
-    "next": ">=14.0.0 <16",
+    "next": ">=14.0.0 <17",
     "paysafe-tz": "^0.1.0"
   },
   "devDependencies": {
@@ -64,7 +64,7 @@
     "@types/node": "^20.16.0",
     "eslint": "^9.12.0",
     "next": "^15.1.0",
-    "paysafe-tz": "file:vendor/paysafe-tz-0.1.0.tgz",
+    "paysafe-tz": "^0.1.0",
     "prettier": "^3.3.3",
     "tsup": "^8.3.0",
     "typescript": "^5.6.3",
