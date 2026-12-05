@@ -1,0 +1,7 @@
+dist
+coverage
+node_modules
+tests/fixtures
+CHANGELOG.md
+examples/**/.next
+examples/**/node_modules

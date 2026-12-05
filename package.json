@@ -1,0 +1,74 @@
+{
+  "name": "paysafe-tz-nextjs",
+  "version": "0.1.0",
+  "description": "Next.js integration for the PaySafe payments API: App Router and Pages Router webhook handlers, a cached server client and a safe payment-status route, built on paysafe-tz",
+  "keywords": [
+    "paysafe",
+    "payments",
+    "tanzania",
+    "mobile-money",
+    "nextjs",
+    "next",
+    "webhooks",
+    "sdk"
+  ],
+  "homepage": "https://paysafe.co.tz/docs",
+  "bugs": "https://github.com/AmDev255/paysafe-nextjs/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmDev255/paysafe-nextjs.git"
+  },
+  "license": "MIT",
+  "author": "PaySafe",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "next": ">=14.0.0 <16",
+    "paysafe-tz": "^0.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.12.0",
+    "@types/node": "^20.16.0",
+    "eslint": "^9.12.0",
+    "next": "^15.1.0",
+    "paysafe-tz": "file:vendor/paysafe-tz-0.1.0.tgz",
+    "prettier": "^3.3.3",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.8.1",
+    "vitest": "^2.1.3"
+  }
+}
